@@ -4,7 +4,7 @@ Stride is a simple front-end e-commerce storefront for shoes and lifestyle footw
 
 ## Live Demo
 
-The project is not deployed in this workspace yet. Add your hosted URL here once the site is published.
+Live demo: https://chethan95155.github.io/Stride-Ecommerce-Web/
 
 ## Features
 
